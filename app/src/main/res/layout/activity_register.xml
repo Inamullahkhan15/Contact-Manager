@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".RegisterActivity">
+
+
+    <TextView
+        android:id="@+id/textView"
+        style="@style/style_name"
+        android:text="@string/registration"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etName"
+        style="@style/style_name"
+        android:autofillHints="name"
+        android:ems="4"
+        android:hint="@string/name2"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        style="@style/style_name"
+        android:autofillHints="emailAddress"
+        android:ems="4"
+        android:hint="@string/enter_your_email2"
+        android:inputType="textEmailAddress" />
+
+    <EditText
+        android:id="@+id/etUniqueId"
+        style="@style/style_name"
+        android:autofillHints="name"
+        android:ems="4"
+        android:hint="@string/enter_your_uniqueid"
+        android:inputType="numberDecimal" />
+
+    <Button
+        android:id="@+id/button"
+        style="@style/style_name"
+        android:text="@string/register" />
+
+    <TextView
+        android:id="@+id/tvLogin"
+        style="@style/style_name"
+        android:text="@string/already_have_an_account_login" />
+</LinearLayout>

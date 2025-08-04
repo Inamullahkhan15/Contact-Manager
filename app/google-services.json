@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "727817520878",
+    "project_id": "contactmanager-744b2",
+    "storage_bucket": "contactmanager-744b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727817520878:android:fd44ff3d33e8da8ceb55ff",
+        "android_client_info": {
+          "package_name": "com.example.contactmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvGKsaiKjxELVuZ3jDZ2frdm1NYioZAME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
